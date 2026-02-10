@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Fylo landing page with dark theme and features grid</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <div>
+    
+    <div class="relative bg-[hsl(217,28%,15%)] text-white min-h-screen ">
+     <!-- Navbar -->
+    <nav class="flex container mx-auto w-11/12 justify-between items-center py-12 relative z-20">
+    <img class="w-20 md:w-40" src="./images/logo.svg" alt="logo" />
+
+    <ul class="flex items-center gap-4 md:gap-10 text-sm md:text-base">
+      <li><a class="hover:underline" href="#"> Features</a></li>
+      <li><a class="hover:underline" href="#">Team</a></li>
+      <li><a class="hover:underline" href="#"> Sign In</a></li>
+    </ul>
+
+  </nav>
+
+  <!-- Hero Content -->
+  <div class="flex flex-col items-center justify-center text-center container mx-auto w-11/12 relative z-20 pt-8 pb-40">
+    <img
+      src="./images/illustration-intro.png"
+      alt="Illustration"
+      class="w-full max-w-[300px] md:max-w-[600px] mb-8"
+    />
+
+    <div class="flex flex-col items-center gap-6 md:gap-8 max-w-[750px]">
+      <h2 class="text-2xl md:text-4xl font-bold leading-tight px-4">
+        All your files in one secure location, accessible anywhere.
+      </h2>
+
+      <p class="text-base md:text-lg px-8 md:px-4 leading-relaxed">
+        Fylo stores all your most important files in one secure location.
+        Access them wherever you need, share and collaborate with friends
+        family, and co-workers.
+      </p>
+
+      <button class="bg-[hsl(198,60%,50%)] hover:bg-[hsl(198,60%,60%)] px-16 md:px-20 py-3 md:py-4 rounded-full font-bold transition-colors text-sm md:text-base">
+        Get Started
+      </button>
+    </div>
+  </div>
+
+  <!-- Background image -->
+  <div class="text-class"></div>
+</div>
+
+   <!-- section 1 -->
+<div class="bg-[hsl(218,28%,13%)] flex items-center justify-center text-white py-20">
+  <div class=" grid grid-cols-1 md:grid-cols-2 gap-20 md:gap-10">
+    <!-- card 1 -->
+    <div class="flex flex-col items-center justify-center max-w-md mx-auto ">
+      <img src="./images/icon-access-anywhere.svg" alt="" class="mb-6" />
+      <div class="text-center">
+        <h6 class="font-bold text-lg mb-3">Access your files, anywhere</h6>
+        <p class="text-sm leading-relaxed">
+          The ability to use a smartphone, tablet, or computer to access
+          your account means your files follow you everywhere.
+        </p>
+      </div>
+    </div>
+
+    <!-- card 2 -->
+    <div class="flex flex-col items-center justify-center max-w-md mx-auto px-4">
+      <img src="./images/icon-security.svg" alt="" class="mb-6" />
+      <div class="text-center">
+        <h6 class="font-bold text-lg mb-3">Security you can trust</h6>
+        <p class="text-sm leading-relaxed">
+          2-factor authentication and user-controlled encryption are just a
+          couple of the security features we allow to help secure your files.
+        </p>
+      </div>
+    </div>
+
+    <!-- card 3 -->
+    <div class="flex flex-col items-center justify-center max-w-md mx-auto px-4">
+      <img src="./images/icon-collaboration.svg" alt="" class="mb-6" />
+      <div class="text-center">
+        <h6 class="font-bold text-lg mb-3">Real-time collaboration</h6>
+        <p class="text-sm leading-relaxed">
+          Securely share files and folders with friends, family and
+          colleagues for live collaboration. No email attachments required.
+        </p>
+      </div>
+    </div>
+
+    <!-- card 4 -->
+    <div class="flex flex-col items-center justify-center max-w-md mx-auto px-4">
+      <img src="./images/icon-any-file.svg" alt="" class="mb-6" />
+      <div class="text-center">
+        <h6 class="font-bold text-lg mb-3">Store any type of file</h6>
+        <p class="text-sm leading-relaxed">
+          Whether you're sharing holidays photos or work documents, Fylo has
+          you covered allowing for all file types to be securely stored and
+          shared.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+ </div>
+
+  <div class="bg-[hsl(218,28%,13%)]">
+
+    <div class="md:flex md:flex-row md:gap-20 p-8 container mx-auto w-11/12">
+      <img src="images/illustration-stay-productive.png" alt="illustration-stay-productive">
+    
+      <div class="text-white">
+
+       <h2 class="text-3xl font-bold my-[5rem]">Stay productive, wherever you are</h2>
+
+       <p class="my-[2rem]">Never let location be an issue when accessing your files. Fylo has you covered for all of your file storage needs.</p>
+
+       <p>Securely share files and folders with friends, family and colleagues for live collaboration. No email attachments required.</p>
+
+       <div class="flex flex-row text-[hsl(176,68%,64%)] mt-[2rem]">
+         <a href="#">See how Fylo works</a>
+         <img src="images/icon-arrow.svg" alt="icon-arrow">
+       </div>
+        <hr class="border border-[hsl(176,68%,64%)] w-[158px]">
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="bg-[hsl(218,28%,13%)] p-7">
+
+    <div class="flex flex-col gap-8 items-center md:flex md:flex-row md:gap-8 container mx-auto w-11/12">
+
+      <div class="bg-[hsl(219,30%,18%)] rounded-[10px]  md:w-90 h-60 text-white text-sm p-8 flex flex-col gap-9">
+       <p class="text-sm">Fylo has improved our team productivity by an order of magnitude. Since making the switch our team has become a well-oiled collaboration machine.</p>
+        <div class="flex flex-row gap-2">
+         <img src="images/profile-1.jpg" alt="profile-1" class="rounded-full h-8 w-8">
+         <div class="flex flex-col">
+           <span class="text-sm">Satish Patel</span>
+           <span class="text-xs">Founder & CEO, Huddle</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-[hsl(219,30%,18%)] rounded-[10px] md:w-90 h-60 text-white text-sm p-8 flex flex-col gap-9">
+       <p class="text-sm">Fylo has improved our team productivity by an order of magnitude. Since making the switch our team has become a well-oiled collaboration machine.</p>
+       <div class="flex flex-row gap-2">
+         <img src="images/profile-2.jpg" alt="profile-2" class="rounded-full h-8 w-8">
+         <div class="flex flex-col">
+           <span class="text-sm">Bruce McKenzie</span>
+           <span class="text-xs">Founder & CEO, Huddle</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-[hsl(219,30%,18%)] rounded-[10px] md:w-90 h-60 text-white text-sm p-8 flex flex-col gap-9">
+       <p class="text-sm">Fylo has improved our team productivity by an order of magnitude. Since making the switch our team has become a well-oiled collaboration machine.</p>
+       <div class="flex flex-row gap-2">
+         <img src="images/profile-3.jpg" alt="profile-3" class="rounded-full h-8 w-8">
+         <div class="flex flex-col">
+           <span class="text-sm">Iva Boyd</span>
+           <span class="text-xs">Founder & CEO, Huddle</span>
+         </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+  
+  <section class="bg-[hsl(218,28%,13%)] py-24 px-6"> 
+    
+    <div class="max-w-4xl mx-auto bg-[hsl(217,28%,15%)] rounded-xl md:p-20 text-center shadow-lg md:relative bottom-[-130px] relative bottom-[-50px] p-10">
+
+      <h2 class="text-2xl md:text-3xl font-semibold text-white mb-4">Get early access today</h2>
+
+      <p class="text-slate-300 mb-8 max-w-2xl mx-auto">It only takes a minute to sign up and our free starter tier is extremely generous. If you have any questions, our support team would be happy to help you.</p>
+
+      <form class="flex flex-col md:flex-row gap-4"><input type="email" placeholder="example@fylo.com" class="flex-1 px-6 py-4 rounded-full text-sm focus:outline-none bg-white" required/>
+       <button type="submit" class="px-8 py-4 rounded-full bg-[hsl(198,60%,50%)] text-white font-semibold hover:bg-cyan-400 transition">Get Started For Free</button>
+      </form>
+
+    </div>
+
+  </section>
+
+  <footer class="bg-[hsl(216,53%,9%)] text-white">
+
+    <div class="md:flex md:flex-row md:p-8">
+
+      <div class="flex flex-col gap-5 p-8">
+        <img src="images/logo.svg" alt="logo" class="w-[10rem] h-[4rem]">
+        <div class="flex flex-row gap-4">
+         <img src="images/icon-location.svg" alt="location" class="rounded-full w-[20px] h-[20px]">
+         <p class="text-xs">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua</p>
+        </div>
+        <div class="flex flex-row gap-4">
+         <img src="images/icon-phone.svg" alt="phone" class="rounded-full w-[20px] h-[20px]">
+         <p>+1-543-123-4567</p>
+        </div>
+        <div class="flex flex-row gap-4">
+         <img src="images/icon-email.svg" alt="email" class="rounded-full w-[20px] h-[20px]">
+         <p>example@fylo.com</p>
+        </div>
+      </div>
+    
+      <div class="space-y-3 text-sm p-8">
+       <a href="#" class="hover:text-white block">About Us</a>
+       <a href="#" class="hover:text-white block">Jobs</a>
+       <a href="#" class="hover:text-white block">Press</a>
+       <a href="#" class="hover:text-white block">Blog</a>
+      </div>
+
+      <div class="space-y-3 text-sm p-8">
+       <a href="#" class="hover:text-white block">Contact Us</a>
+       <a href="#" class="hover:text-white block">Terms</a>
+       <a href="#" class="hover:text-white block">Privacy</a>
+      </div>
+    
+    </div>
+  
+  </footer>
+
+  
+
+  
+
+  
+</body>
+</html>
